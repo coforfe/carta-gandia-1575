@@ -51,8 +51,16 @@ la tabla de una parte de la de Zúñiga, se ha comprobado en otra parte apartada
 **Límite de las dos.** Un solo lector, que al copiar los signos ya adivinaba el sistema: la comprobación no es del todo ciega. La prueba 2 dice que sale castellano; que la lectura sea correcta frase a frase se apoya
 en el sentido, porque no hay texto de la época con que cotejarla.
 
+## Lectura (2026-12-26)
+
+- En [español](lectura_carta_gandia_1575.md) y en [inglés](lectura_carta_gandia_1575.en.md). Edición línea a línea en `resultados/edicion_gandia.txt`.
+- **Tabla de edición:** `analisis/tabla_gandia_1575_v2.py`, la sellada más `7` = o y `lis` = Su Magestad (inferidos del sentido).
+- **Un cambio en la copia:** 612r.16, `q-` pasa a `9-`: «al servicio». Está en `resultados/transcripcion_v2_gandia.txt`; la v1 no se toca.
+- **Cotejo:** `python3 -I analisis/cotejar.py .` compara la edición con la salida de la tabla: 876 letras, 28 líneas, ninguna diferencia fuera de lo marcado como suplido o apartado.
+- **Contraste externo:** las cartas de Gandía e Idiáquez a Felipe II del 22, 24 y 30 de octubre (Pacini 2020, n.os 222, 229 y 234) cuentan los mismos hechos: la salida del cardenal, Casale y la petición de órdenes a don Juan.
+
 ## Lo que falta por cerrar
 
-- **Sin valor en la tabla sellada:** `7` (por el sentido, «o»: «reputaci7n», «7rden»), `lis` (por el sentido, ¿«Su Magestad»?) y un signo cortado en 612v.5.
-- **Dudoso:** 612r.13, «de aquela s i», y los finales de línea del f. 612v, que tapa la encuadernación.
-- Falta copiar la posdata en claro, escribir la lectura comentada y una revisión por otra persona.
+- **612r.13** («aquela s i», ¿señoría?), **612v.3** (final del verbo) y **612v.5** (quién escribe «largamente»).
+- La carta de Zúñiga del 9 de octubre no se ha editado: su texto ya se conoce por la copia de la época.
+- Una revisión por otra persona.
