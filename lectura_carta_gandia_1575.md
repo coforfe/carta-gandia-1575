@@ -12,6 +12,10 @@ al cardenal, cosa nada fácil. Se reunirán en Casale dentro de seis días para 
 - `[ ]`: no está en el papel o lo tapa la encuadernación; lo suplimos por el sentido. `[…]`: falta y no lo suplimos. *Cursiva*: un signo que vale una palabra entera.
 - La puntuación, las mayúsculas y la separación de palabras son nuestras. La grafía es la del papel.
 
+**Encabezado, sin cifra**
+
+Ser(enissi)mo Señor
+
 **En cifra**
 
 La constancia y la paciencia han hecho el buen efecto que suelen, pues hemos salido de Genova con la autoridad de *Su Magestad* (a) y buena reputacion de sus criados que se deseava, y tan bien con satisfacion de
@@ -55,7 +59,7 @@ asentará la tregua y se pacificará todo, como se ha procurado y se desea.
 | c | [que] conviene | pone «ve conviene»; parece un descuido de quien cifró | inferido |
 | d | conformasemo[s] | el final de la línea queda en el margen | inferido, probable |
 | e | se en[…] bien | falta el final del verbo; podría ser «encamine» o «enderece» | sin resolver |
-| f | el […] | un signo de palabra entera, cortado por la encuadernación: quién escribe «largamente» | sin resolver |
+| f | el […] | un número con raya encima, que empieza por 1; el resto lo corta la encuadernación. Por el orden alfabético de esos números cabría «embaxador», que sería Idiáquez (conjetura) | sin resolver |
 
 El signo `7` tampoco sale en la carta de donde se sacó la tabla. Aparece diez veces y en todas hace falta una «o»: «reputacion», «negocio», «necesario».
 

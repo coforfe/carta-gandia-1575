@@ -54,13 +54,15 @@ en el sentido, porque no hay texto de la época con que cotejarla.
 ## Lectura (2026-12-26)
 
 - En [español](lectura_carta_gandia_1575.md) y en [inglés](lectura_carta_gandia_1575.en.md). Edición línea a línea en `resultados/edicion_gandia.txt`.
-- **Tabla de edición:** `analisis/tabla_gandia_1575_v2.py`, la sellada más `7` = o y `lis` = Su Magestad (inferidos del sentido).
+- **Tabla de edición:** `analisis/tabla_gandia_1575_v2.py`, la sellada más `7` = o y `lis` = Su Magestad (inferidos del sentido) y nueve palabras que da el texto de la época de la reserva,
+  entre ellas `66` = porque (en la sellada, «para que»). Ninguna de esas nueve sale en la carta de Gandía.
+- **Los números van por orden alfabético** en las dos series, con y sin raya (comprobado en `analisis/clave_en_readme.py`). Se vio después de la prueba 1.
 - **Un cambio en la copia:** 612r.16, `q-` pasa a `9-`: «al servicio». Está en `resultados/transcripcion_v2_gandia.txt`; la v1 no se toca.
 - **Cotejo:** `python3 -I analisis/cotejar.py .` compara la edición con la salida de la tabla: 876 letras, 28 líneas, ninguna diferencia fuera de lo marcado como suplido o apartado.
 - **Contraste externo:** las cartas de Gandía e Idiáquez a Felipe II del 22, 24 y 30 de octubre (Pacini 2020, n.os 222, 229 y 234) cuentan los mismos hechos: la salida del cardenal, Casale y la petición de órdenes a don Juan.
 
 ## Lo que falta por cerrar
 
-- **612r.13** («aquela s i», ¿señoría?), **612v.3** (final del verbo) y **612v.5** (quién escribe «largamente»).
+- **612r.13** («aquela s i», ¿señoría?), **612v.3** (final del verbo) y **612v.5** (quién escribe «largamente»: un número con raya que empieza por 1; cabría «embaxador», conjetura).
 - La carta de Zúñiga del 9 de octubre no se ha editado: su texto ya se conoce por la copia de la época.
 - Una revisión por otra persona.

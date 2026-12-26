@@ -1,4 +1,5 @@
 # Edición de la carta de Gandía, línea a línea. [ ] suplido: no está o no se ve en el papel. { } está en el papel y se aparta del texto. ( ) abreviatura desarrollada.
+# Encabezado, sin cifra: Ser(enissi)mo Señor
 612r.1 La constancia y la paciencia han hecho el
 612r.2 buen efecto que suelen, pues hemos salido de
 612r.3 Genova con la autoridad de Su Magestad y buena re-

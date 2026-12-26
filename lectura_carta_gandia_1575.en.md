@@ -9,8 +9,12 @@ the cardinal away with them, which was not easy. They will meet at Casale in six
 
 ## Text
 
-The Spanish text, with every supplied letter marked, is in the [Spanish version](lectura_carta_gandia_1575.md). In the translation, `[ ]` marks what is missing or hidden by the binding and supplied from the
+- The Spanish text, with every supplied letter marked, is in the [Spanish version](lectura_carta_gandia_1575.md). In the translation, `[ ]` marks what is missing or hidden by the binding and supplied from the
 sense, and `[…]` what is missing and not supplied.
+
+**Heading, in clear**
+
+Most Serene Lord
 
 **In cipher**
 
@@ -43,7 +47,7 @@ Y. H.'s true servant, the Du[ke] of Gand[ía].
 | c | [that] we ought | it says "ve conviene"; apparently a slip by whoever enciphered it | inferred |
 | d | we should agree | the end of the line runs into the margin | inferred, probable |
 | e | may […] well | the end of the verb is missing; it could be *encamine* or *enderece* | unresolved |
-| f | the […] | a sign for a whole word, cut by the binding: who is writing "at length" | unresolved |
+| f | the […] | a number with a bar above, beginning with 1; the binding cuts the rest. The alphabetical order of those numbers would allow *embaxador* (ambassador), that is Idiáquez (conjecture) | unresolved |
 
 The sign `7` does not occur in the letter the table comes from either. It appears ten times, and an "o" is needed every time: *reputacion*, *negocio*, *necesario*.
 
