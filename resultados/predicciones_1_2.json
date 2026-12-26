@@ -1,0 +1,21 @@
+{
+ "fecha": "2026-12-26",
+ "advertencia": "Un solo lector. Al copiar los signos ya adivinaba el sistema, también en la reserva y en la carta de Gandía, así que esta comprobación no es del todo ciega. El texto de la época de la reserva (f. 607r) no se ha copiado ni alineado todavía.",
+ "prueba_1": {
+  "pregunta": "¿La tabla cerrada lee la parte reservada de la carta del 9 (604r.20-604v.10)?",
+  "prediccion": "parecido >= 0,70 y al menos 0,25 por encima de la mejor de 200 tablas barajadas",
+  "refuta": "parecido < 0,50 o menos de 0,10 por encima de las barajadas; entre medias, dudoso"
+ },
+ "prueba_2": {
+  "pregunta": "¿La misma tabla da castellano en la carta de Gandía?",
+  "prediccion": "nota >= -0,95, por encima de las 200 barajadas en 0,05 o más, y valor para el 90 % de los signos o más",
+  "refuta": "nota igual o peor que la mejor barajada; entre medias, dudoso"
+ },
+ "sha256": {
+  "analisis/tabla_gandia_1575.py": "cf90c26811efbcd09720f1a712dd7ec3a68ed00bbda0789e3137e9ed1ecf4662",
+  "analisis/prueba_reserva.py": "54af4f128eff0e7a480d0d9373ceb30f29816a4d60faebdc500db1a6921dcf26",
+  "analisis/prueba_gandia.py": "a42d4dadbf4c1914fcf6ca366a61b1d40e83d5783a91d54aee932b1c00182f2a",
+  "resultados/transcripcion_v1_zuniga9.txt": "7b49f911c5b0e80c6240ebdb9104a246d6e798c05510562a57cb9b9b2fcca9f4",
+  "resultados/transcripcion_v1_gandia.txt": "6729a419da04d97b694187756673678546cb36f047ca983f6a150d448b33a50f"
+ }
+}
