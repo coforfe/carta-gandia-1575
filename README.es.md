@@ -6,7 +6,7 @@
 
 > **Estado: la clave está encontrada y la carta se lee de corrido.** La clave se sacó de otra carta del mismo tomo, que conserva una copia en claro de la época, y se comprobó en un trozo guardado aparte. Quedan una palabra dudosa y dos huecos que tapa la encuadernación. Falta que la revise una persona experta. [Aquí está la lectura](lectura_carta_gandia_1575.md).
 
-**Ir a:** [Qué dice](#qué-dice-la-carta-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
+**Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dice](#qué-dice-la-carta-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
 
 ## Resumen ejecutivo
 
@@ -37,6 +37,41 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 - **Cuánto falla la transcripción.** La hizo y la repasó el mismo lector, un modelo de Claude.
 
 Es un proyecto hermano de la [carta de París de 1575](https://github.com/coforfe/carta-paris-1575), del mismo tomo; de las cartas de Londres de [1687](https://github.com/coforfe/carta-londres-1687) y [1624](https://github.com/coforfe/carta-londres-1624), y de las [cartas de Carlos V de 1530](https://github.com/coforfe/cartas-carlosv-1530).
+
+<!-- contexto -->
+## Contexto histórico y personajes
+
+**Por qué se escribió.** En marzo de 1575 una revuelta dio el poder en Génova a los nobles nuevos, y los nobles viejos se marcharon. Génova era una pieza clave para España: su puerto unía la Península con Milán y sus banqueros prestaban dinero al rey.
+
+**Qué preocupaba.** Que la guerra entre genoveses abriera la puerta a Francia. Felipe II mandó mediadores, y también el papa. El duque pide a don Juan órdenes «con mucha brevedad», porque prevé que ponerse de acuerdo sobre el gobierno será difícil. Las nuevas leyes llegaron en 1576.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg"><img src="docs/img/retratos/1573_don_juan_de_austria.jpg" width="110" alt="Retrato de Don Juan de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_de_Austria">Don Juan de Austria</a></b><br>recibe la carta</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Anonimo_Giovanni_Morone.jpg"><img src="docs/img/retratos/1575_genova_cardenal_morone.jpg" width="110" alt="Retrato de El cardenal Morone"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Giovanni_Girolamo_Morone">El cardenal Morone</a></b><br>legado del papa</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>rey de España</sub></td>
+</tr>
+</table>
+
+- *Escribe:* el **[duque de Gandía](https://es.wikipedia.org/wiki/Ducado_de_Gand%C3%ADa)** (el título), Carlos de Borja, enviado de Felipe II.
+- *Recibe:* **[don Juan de Austria](https://es.wikipedia.org/wiki/Juan_de_Austria)**.
+- *Se menciona a:* el **[cardenal Giovanni Morone](https://es.wikipedia.org/wiki/Giovanni_Girolamo_Morone)**, legado del papa; **[Felipe II](https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a)**; «los de dentro», los nobles nuevos, y «los de fuera», los viejos.
+
+*Cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
+
+<details><summary><b>Retratos: autores, fechas y licencias</b></summary>
+
+Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), recortados y reducidos. No todos son de la época de la carta. Autor, fecha e identificación son los que da Commons.
+
+- **Don Juan de Austria:** Alonso Sánchez Coello, 1567. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg)
+- **El cardenal Morone:** anónimo, siglo XVIII. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Anonimo_Giovanni_Morone.jpg)
+- **Felipe II:** Sofonisba Anguissola, 1565. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg)
+
+</details>
+
+<!-- /contexto -->
 
 ## Qué dice la carta, en español y en inglés
 
@@ -236,3 +271,4 @@ Los análisis se escribieron y ejecutaron con ayuda de Claude (Anthropic) como a
 - **Código** (`analisis/`): [MIT](LICENSE).
 - **Informes, textos, figuras y resultados:** [CC BY 4.0](LICENSE-CC-BY-4.0.md).
 - **Fotografías:** Biblioteca Nacional de España, CC BY 4.0.
+- **Retratos:** Wikimedia Commons, cada uno con la licencia que se indica en [su apartado](#contexto-histórico-y-personajes).

@@ -6,7 +6,7 @@
 
 > **Status: the key has been found and the letter reads as continuous text.** The key was drawn from another letter in the same volume, which survives with a clear copy of the time, and tested on a passage that had been set aside. One doubtful word remains, along with two gaps hidden by the binding. It still needs review by a human expert. [The reading is here](lectura_carta_gandia_1575.en.md).
 
-**Go to:** [What it says](#what-the-letter-says-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What comes next](#what-comes-next) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
+**Go to:** [Context and people](#historical-context-and-people) · [What it says](#what-the-letter-says-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What comes next](#what-comes-next) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
 
 ## Executive summary
 
@@ -37,6 +37,41 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 - **How often the transcription is wrong.** The same reader, a Claude model, made it and rechecked it.
 
 It is a sister project of the [Paris letter of 1575](https://github.com/coforfe/carta-paris-1575), from the same volume; of the London letters of [1687](https://github.com/coforfe/carta-londres-1687) and [1624](https://github.com/coforfe/carta-londres-1624); and of the [letters of Charles V of 1530](https://github.com/coforfe/cartas-carlosv-1530).
+
+<!-- contexto -->
+## Historical context and people
+
+**Why it was written.** In March 1575 a revolt gave power in Genoa to the new nobles, and the old nobles left. Genoa was a key piece for Spain: its port linked the Peninsula with Milan, and its bankers lent money to the king.
+
+**What was worrying them.** That war among the Genoese might open the door to France. Philip II sent mediators, and so did the pope. The duke asks Don John for orders “very soon”, because he expects that agreeing on the government will be hard. The new laws came in 1576.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg"><img src="docs/img/retratos/1573_don_juan_de_austria.jpg" width="110" alt="Portrait of Don John of Austria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/John_of_Austria">Don John of Austria</a></b><br>recipient</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Anonimo_Giovanni_Morone.jpg"><img src="docs/img/retratos/1575_genova_cardenal_morone.jpg" width="110" alt="Portrait of Cardinal Morone"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Giovanni_Morone">Cardinal Morone</a></b><br>papal legate</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>King of Spain</sub></td>
+</tr>
+</table>
+
+- *Writer:* the **[Duke of Gandía](https://en.wikipedia.org/wiki/Duchy_of_Gand%C3%ADa)** (the title), Carlos de Borja, Philip II's envoy.
+- *Recipient:* **[Don John of Austria](https://en.wikipedia.org/wiki/John_of_Austria)**.
+- *Mentioned:* **[Cardinal Giovanni Morone](https://en.wikipedia.org/wiki/Giovanni_Morone)**, the pope's legate; **[Philip II](https://en.wikipedia.org/wiki/Philip_II_of_Spain)**; “those inside”, the new nobles, and “those outside”, the old ones.
+
+*Each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
+
+<details><summary><b>Portraits: artists, dates and licences</b></summary>
+
+The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cropped and reduced. Not all of them are from the time of the letter. Artist, date and identification are those given by Commons.
+
+- **Don John of Austria:** Alonso Sánchez Coello, 1567. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg)
+- **Cardinal Morone:** anonymous, 18th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Anonimo_Giovanni_Morone.jpg)
+- **Philip II:** Sofonisba Anguissola, 1565. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg)
+
+</details>
+
+<!-- /contexto -->
 
 ## What the letter says, in Spanish and English
 
@@ -236,3 +271,4 @@ The analyses were written and run with the help of Claude (Anthropic) as a progr
 - **Code** (`analisis/`): [MIT](LICENSE).
 - **Reports, text, figures and results:** [CC BY 4.0](LICENSE-CC-BY-4.0.md).
 - **Photographs:** Biblioteca Nacional de España, CC BY 4.0.
+- **Portraits:** Wikimedia Commons, each under the licence given in [its section](#historical-context-and-people).
