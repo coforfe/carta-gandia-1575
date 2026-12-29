@@ -2,7 +2,7 @@
 
 [English](README.md) · **Español**
 
-**Parte de la serie [Cartas en clave, 1524-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1575-genova).
+**Parte de la serie [Cartas en clave, 1524-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1575-genova).
 
 > **Estado: la clave está encontrada y la carta se lee de corrido.** La clave se sacó de otra carta del mismo tomo, que conserva una copia en claro de la época, y se comprobó en un trozo guardado aparte. Quedan una palabra dudosa y dos huecos que tapa la encuadernación. Falta que la revise una persona experta. [Aquí está la lectura](lectura_carta_gandia_1575.md).
 
