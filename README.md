@@ -2,7 +2,7 @@
 
 **English** · [Español](README.es.md)
 
-**Part of the series [Letters in cipher, 1524-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.md).** It gathers all the letters in historical order, with [the context and the people of this one](https://github.com/coforfe/cartas-cifradas/blob/main/README.md#carta-1575-genova).
+**Part of the series [Letters in cipher, 1523-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.md).** It gathers all the letters in historical order, with [the context and the people of this one](https://github.com/coforfe/cartas-cifradas/blob/main/README.md#carta-1575-genova).
 
 > **Status: the key has been found and the letter reads as continuous text.** The key was drawn from another letter in the same volume, which survives with a clear copy of the time, and tested on a passage that had been set aside. One doubtful word remains, along with two gaps hidden by the binding. It still needs review by a human expert. [The reading is here](lectura_carta_gandia_1575.en.md).
 
