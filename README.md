@@ -185,6 +185,14 @@ With the doubts and the notes on names: [reading in English](lectura_carta_gandi
 
 ---
 
+### The same key, worked out by another route · 1 January 2027
+
+**In one sentence:** another Spanish letter, from Genoa and of December 1576, uses this same key, and there it has been worked out from the cipher alone.
+
+- **They agree** on the 20 letters and 5 marks that can be compared. It is [Pedro de Mendoza's letter](https://github.com/coforfe/carta-mendoza-1576) to Philip II about Finale.
+- **`7` = o**, which here came from the sense, comes there from the cipher alone, nine times.
+- **`lis` = Su Majestad** fits the alphabetical order of its series: *secretario* `dus`, *señor* `fus`, *servicio* `ges`, *siempre* `gus`, *Su Majestad* `lis`, *verdad* `quus`, *Vuestra Majestad* `tes`.
+
 ### Tests 1 and 2 and first reading · 26 December 2026
 
 ![A line of Gandía's letter with the value of each sign below: de alli al cardenal de no se ha hecho poco](docs/img/al_cardenal.jpg)

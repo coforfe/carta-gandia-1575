@@ -185,6 +185,14 @@ Con las dudas y las notas sobre los nombres: [lectura en español](lectura_carta
 
 ---
 
+### La misma clave, sacada por otro camino · 1 de enero de 2027
+
+**En una frase:** otra carta española, de Génova y de diciembre de 1576, usa esta misma clave, y allí se ha sacado solo de la cifra.
+
+- **Coinciden** las 20 letras y las 5 marcas que se pueden comparar. Es la [carta de Pedro de Mendoza](https://github.com/coforfe/carta-mendoza-1576) a Felipe II sobre Finale.
+- **`7` = o**, que aquí salía del sentido, allí sale de la cifra sola, nueve veces.
+- **`lis` = Su Majestad** encaja en el orden alfabético de su serie: *secretario* `dus`, *señor* `fus`, *servicio* `ges`, *siempre* `gus`, *Su Majestad* `lis`, *verdad* `quus`, *Vuestra Majestad* `tes`.
+
 ### Pruebas 1 y 2 y primera lectura · 26 de diciembre de 2026
 
 ![Una línea de la carta de Gandía con el valor de cada signo debajo: de alli al cardenal de no se ha hecho poco](docs/img/al_cardenal.jpg)
